@@ -1,0 +1,17 @@
+{
+  "year": 2026,
+  "authorEmail": "you@example.com",
+  "authorName": "You",
+  "repositoryRoots": [
+    "~/projects"
+  ],
+  "excludedRepositories": [],
+  "agents": {},
+  "districts": {
+    "projects": {
+      "name": "My Projects",
+      "color": "#82948a"
+    }
+  },
+  "projects": {}
+}

@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+__pycache__/
+config.json
+data/raw.json
+src/city.json
+Year City.html
+docs/
+# Over GitHub's 100 MB limit. Rebuild with: npm run film
+Year City.mp4

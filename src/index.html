@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Year City</title>
+<style>/*CSS*/</style></head>
+<body>
+<canvas id="c" tabindex="0" aria-label="A 3D city of your projects. Use Find a project to visit any building."></canvas>
+<div id="labels" aria-hidden="true"></div>
+<main id="intro">
+  <h1>A year of work, as a city</h1>
+  <p id="lede"></p>
+  <button id="watch" class="primary">Watch the year</button>
+  <details><summary>How to read the city</summary>
+    <dl>
+      <dt>A floor</dt><dd>One day you worked on that project.</dd>
+      <dt>A lit window</dt><dd>One hour of that day with a commit, yours or an agent’s. Morning faces east, afternoon south, evening west and the small hours north.</dd>
+      <dt>The dimmer glow</dt><dd>How recently you worked there. It fades slowly.</dd>
+      <dt>A crane</dt><dd>You worked there in the past seven days.</dd>
+      <dt>A car</dt><dd>One commit from the past seven days.</dd>
+      <dt>The light</dt><dd>The year as one day: dawn in January, night on the last day of the year.</dd>
+    </dl></details>
+</main>
+<div id="when" aria-hidden="true"><b id="date"></b><span id="note"></span></div>
+<div id="end" aria-hidden="true"><b>You built this.</b><span id="endline"></span></div>
+<aside id="panel" hidden aria-live="polite"><button id="close" aria-label="Close">Close</button><h2 id="pn"></h2><p id="pa"></p><dl id="pf"></dl><div id="pc"></div></aside>
+<footer id="bar">
+  <button id="play">Play</button>
+  <div id="track"><canvas id="days"></canvas><input id="scrub" type="range" min="0" step="0.05" aria-label="Day of the year"></div>
+  <select id="find" aria-label="Find a project"><option value="">Find a project</option></select>
+  <button id="follow" hidden>Follow the tour</button>
+  <button id="night" aria-pressed="false">Night</button>
+  <button id="sound" aria-pressed="true">Sound</button>
+</footer>
+<script>/*JS*/</script></body></html>

@@ -1,0 +1,16 @@
+{
+  "name": "year-city",
+  "version": "1.0.0",
+  "description": "A year of Git history as a living 3D city",
+  "scripts": {
+    "build": "node build.mjs",
+    "film": "node tools/film.mjs"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "three": "^0.188.0"
+  },
+  "private": true
+}
