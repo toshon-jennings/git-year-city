@@ -28,3 +28,5 @@ Each configured repository root is scanned one folder deep. Repositories with th
 ## Development
 
 Run `npm run build` after generating `src/city.json` to rebundle the standalone HTML. `npm run film` renders a video and additionally requires Google Chrome and ffmpeg with libx264 support.
+
+Run the local-history pipeline tests with `python3 -m unittest discover -s tests -v`.
