@@ -32,6 +32,14 @@ class HistoryPipelineTests(unittest.TestCase):
             "2024-12-30T21:00:00+00:00",
             "agent.txt",
         )
+        self._commit(
+            self.repositories / "demo-app",
+            "unmatched author work",
+            "other@example.com",
+            "Other",
+            "2024-12-31T12:00:00+00:00",
+            "other.txt",
+        )
         self.config = {
             "year": 2024,
             "authorEmail": "you@example.com",
